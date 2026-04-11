@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Pill Tracker</title>
+    <title>Privacy Policy - Pill and Vitamin Reminder</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
@@ -49,153 +49,284 @@
             border-radius: 5px;
             margin-top: 20px;
         }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+            color: #34495e;
+        }
     </style>
 </head>
 <body>
 <div class="container">
 
-<h1>Privacy Policy for Pill Tracker</h1>
+<h1>Privacy Policy for Pill and Vitamin Reminder</h1>
 
 <p class="last-updated"><strong>Effective Date:</strong> February 12, 2026</p>
-<p class="last-updated"><strong>Last Updated:</strong> March 2, 2026</p>
+<p class="last-updated"><strong>Last Updated:</strong> April 10, 2026</p>
 
 <h2>1. Introduction</h2>
 <p>
-Pill Tracker ("we," "our," or "the App") is developed and operated by Prokhvatilov Daniil, located in Ukraine.
-We are committed to protecting your privacy. This Privacy Policy explains how our mobile application handles your information.
+    Pill and Vitamin Reminder ("we," "our," or "the App") is developed and operated by Prokhvatilov Daniil, located in Ukraine.
+    We are committed to protecting your privacy. This Privacy Policy explains how our mobile application collects, uses, and
+    protects your information, including data collected by third-party services integrated into the App.
 </p>
 
-<h2>2. Information We Collect</h2>
+<h2>2. Information Stored Locally on Your Device</h2>
 
-<h3>2.1 Information Stored Locally on Your Device</h3>
-<p>Pill Tracker stores the following data locally on your device:</p>
+<h3>2.1 Medication and Health Data</h3>
+<p>The following data is stored exclusively on your device using a local database (SQLite):</p>
 <ul>
-<li><strong>Medication Data:</strong> Medication name, dosage, schedule, course duration</li>
-<li><strong>Intake History:</strong> Records of taken or missed doses</li>
-<li><strong>Profiles:</strong> Optional profiles (e.g., parent, child, senior)</li>
-<li><strong>Notes & Meal Timing:</strong> Before/after food information</li>
-<li><strong>App Settings:</strong> Reminder preferences, widget settings, notification settings</li>
+    <li><strong>Medication Data:</strong> Medication names, dosages, schedules, frequency, icons, colors, course duration, and stock levels</li>
+    <li><strong>Dose History:</strong> Records of taken, missed, skipped, and snoozed doses with timestamps</li>
+    <li><strong>Medication Photos:</strong> Images you attach to medications for visual identification</li>
+    <li><strong>App Settings:</strong> Language, time format, notification preferences, first day of week</li>
+    <li><strong>Analytics Data:</strong> Adherence scores, missed time patterns, and weekly statistics — all calculated locally</li>
 </ul>
 
-<p><strong>Important:</strong> All medication data is stored locally on your device by default. We do not have direct access to this information.</p>
+<p><strong>Important:</strong> All medication and health data is stored locally on your device only. We do not have access to this
+    information, and it is never transmitted to our servers or any third party. This data remains entirely under your control.</p>
 
-<h3>2.2 Optional Features</h3>
+<h3>2.2 What We Do NOT Collect Directly</h3>
 <ul>
-<li><strong>Lock Screen Widgets:</strong> Display scheduled medication reminders</li>
-<li><strong>Apple Watch Sync:</strong> Data syncs between iPhone and Apple Watch using Apple frameworks</li>
-<li><strong>Scan Feature (Camera):</strong> Camera access may be used to scan barcodes or medication packaging</li>
-<li><strong>Medication Photos:</strong> Users may take photos or select images from their device gallery and attach them to medications for easier identification</li>
-<li><strong>Medication Database:</strong> Used to simplify medication entry</li>
-<li><strong>Call-style Alerts:</strong> Simulated incoming reminder alerts (no real phone calls)</li>
+    <li>Personal identification information (name, email, phone number)</li>
+    <li>Location data</li>
+    <li>Contact lists</li>
+    <li>Photos or media unless you manually choose to attach them to a medication</li>
+    <li>Health data from HealthKit or any health APIs</li>
 </ul>
 
-<h3>2.3 Device Information</h3>
+<h2>3. Information Collected by Third-Party Services</h2>
+
+<p>The App integrates third-party services that may collect certain data as described below:</p>
+
+<h3>3.1 Google AdMob (Advertising)</h3>
 <p>
-We may collect limited technical information such as app version, device model, operating system version,
-and crash logs solely to improve app stability and performance.
+    The free version of the App displays advertisements provided by Google AdMob. AdMob may collect the following data
+    to serve and personalize advertisements:
+</p>
+<ul>
+    <li><strong>Device Identifier (IDFA/Advertising ID):</strong> Used to deliver relevant ads and measure ad performance</li>
+    <li><strong>Advertising Data:</strong> Information about advertisements you have viewed or interacted with</li>
+    <li><strong>Device Information:</strong> Device model, operating system version, screen size, and network type</li>
+    <li><strong>IP Address:</strong> Used for approximate geographic targeting of advertisements</li>
+</ul>
+<p>
+    AdMob's data collection is governed by
+    <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+    Premium subscribers do not see advertisements, and AdMob does not collect data from Premium users.
 </p>
 
-<h3>2.4 What We Do NOT Collect</h3>
+<h3>3.2 RevenueCat (Subscription Management)</h3>
+<p>
+    We use RevenueCat to manage Premium subscriptions and in-app purchases. RevenueCat may collect:
+</p>
 <ul>
-<li>Personal identification information (name, phone number)</li>
-<li>Location data</li>
-<li>Contact lists</li>
-<li>Photos or media from your device unless you manually choose to attach them to a medication</li>
-<li>Health data beyond what you manually input</li>
+    <li><strong>Anonymous User ID:</strong> A randomly generated identifier (not linked to your personal identity)</li>
+    <li><strong>Purchase History:</strong> Subscription status, transaction dates, and product identifiers</li>
+    <li><strong>Device Information:</strong> Device model and operating system version</li>
+</ul>
+<p>
+    RevenueCat does not collect your name, email, or any personal identification information.
+    RevenueCat's data practices are described in their
+    <a href="https://www.revenuecat.com/privacy" target="_blank">Privacy Policy</a>.
+</p>
+
+<h3>3.3 Apple/Google Push Notification Services</h3>
+<p>
+    The App uses platform notification services (APNs for iOS, FCM for Android) to deliver medication reminders.
+    These services use a device token to route notifications to your device. This token does not contain personal information
+    and cannot be used to identify you.
+</p>
+
+<h2>4. App Tracking Transparency (iOS)</h2>
+<p>
+    On iOS devices, the App requests your permission to track your activity across other companies' apps and websites
+    through Apple's App Tracking Transparency (ATT) framework. This prompt appears before any advertising data is collected.
+</p>
+<ul>
+    <li><strong>If you choose "Allow":</strong> AdMob may use your device's advertising identifier to deliver personalized ads.
+        This may result in more relevant advertisements and higher quality ad experience.</li>
+    <li><strong>If you choose "Ask App Not to Track":</strong> AdMob will not use your advertising identifier for cross-app tracking.
+        You will still see advertisements, but they may be less relevant to your interests.</li>
+</ul>
+<p>
+    You can change your tracking preference at any time in your device settings under Settings → Privacy & Security → Tracking.
+</p>
+
+<h2>5. Summary of Data Collection</h2>
+
+<table>
+    <tr>
+        <th>Data Type</th>
+        <th>Collected By</th>
+        <th>Purpose</th>
+        <th>Linked to Identity</th>
+        <th>Used for Tracking</th>
+    </tr>
+    <tr>
+        <td>Medication Data</td>
+        <td>Stored locally only</td>
+        <td>App functionality</td>
+        <td>No</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Device ID (IDFA)</td>
+        <td>Google AdMob</td>
+        <td>Advertising</td>
+        <td>No</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>Purchase History</td>
+        <td>RevenueCat</td>
+        <td>Subscription management</td>
+        <td>No</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Product Interaction</td>
+        <td>AdMob / RevenueCat</td>
+        <td>Analytics</td>
+        <td>No</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Advertising Data</td>
+        <td>Google AdMob</td>
+        <td>Advertising</td>
+        <td>No</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>Crash Data</td>
+        <td>Platform services</td>
+        <td>App stability</td>
+        <td>No</td>
+        <td>No</td>
+    </tr>
+</table>
+
+<h2>6. Camera and Photo Library</h2>
+<p>The App may request access to your device camera and photo library for medication photos:</p>
+<ul>
+    <li><strong>Purpose:</strong> To allow you to attach photos to medications for easier visual identification</li>
+    <li><strong>Camera Access:</strong> Used only when you actively choose to take a photo. The App does not record video or capture images in the background</li>
+    <li><strong>Photo Library Access:</strong> You may optionally select existing images from your gallery. The App accesses only the photos you explicitly choose</li>
+    <li><strong>Storage:</strong> Photos are stored locally on your device as part of your medication data</li>
+    <li><strong>No Upload:</strong> The App does not upload, transmit, analyze, or share your photos with the developer or any third party</li>
+    <li><strong>User Control:</strong> You can remove photos at any time within the App. Camera and photo permissions can be revoked in your device settings. The App remains fully functional without these permissions</li>
 </ul>
 
-<h3>2.5 Camera and Photo Library Usage</h3>
-
+<h2>7. Data Export</h2>
 <p>
-The App may request access to your device camera and photo library if you choose to use medication photo or scanning features.
+    The App allows you to export your medication data in PDF and CSV formats. These files are generated locally on your
+    device and are shared only through the sharing method you choose (email, messaging, etc.). We do not have access to
+    your exported files.
 </p>
 
+<h2>8. Data Storage and Security</h2>
+<p>
+    All medication data is stored locally on your device using SQLite database with secure storage mechanisms provided
+    by the operating system (iOS Keychain, Android Keystore for sensitive data). Since we do not collect or transmit
+    your medication data to external servers, your information remains under your control at all times.
+</p>
+<p>
+    Data collected by third-party services (AdMob, RevenueCat) is stored and secured according to their respective
+    security practices and privacy policies.
+</p>
+
+<h2>9. Data Sharing</h2>
+<p>We do not sell your personal data to any third party.</p>
+<p>Data may be shared in the following limited circumstances:</p>
 <ul>
-<li><strong>Purpose:</strong>
-To scan medication packaging and allow you to attach photos to medications so you can visually recognize them later.
-</li>
-
-<li><strong>Camera Access:</strong>
-The camera is used only when you actively choose to take a photo or scan a medication.
-The App does not record video or capture images in the background.
-</li>
-
-<li><strong>Photo Library Access:</strong>
-You may optionally select existing images from your device gallery.
-The App accesses only the photos you explicitly choose.
-</li>
-
-<li><strong>Storage:</strong>
-Photos are stored locally on your device as part of your medication data.
-</li>
-
-<li><strong>No Automatic Upload:</strong>
-The App does not upload, transmit, analyze, or share your photos with the developer or third parties.
-</li>
-
-<li><strong>User Control:</strong>
-You can remove photos at any time by deleting them inside the App or removing the medication entry.
-</li>
-
-<li><strong>Permissions:</strong>
-Camera and photo library permissions are optional and can be revoked at any time in your device settings.
-The App remains functional without these features.
-</li>
+    <li><strong>Third-party advertising:</strong> AdMob receives device identifiers and advertising data for ad delivery (free tier only)</li>
+    <li><strong>Subscription management:</strong> RevenueCat receives anonymous purchase data to manage your subscription</li>
+    <li><strong>Legal requirements:</strong> We may disclose information if required by law or valid legal process</li>
+    <li><strong>User-initiated sharing:</strong> When you use the export feature to share PDF or CSV reports</li>
 </ul>
 
-<h2>3. Data Storage and Security</h2>
+<h2>10. Your Rights and Choices</h2>
+<ul>
+    <li><strong>Opt out of personalized ads:</strong> Use the ATT prompt (iOS) or device advertising settings to limit ad tracking</li>
+    <li><strong>Delete your data:</strong> Remove medications, photos, and history within the App settings, or uninstall the App to delete all local data</li>
+    <li><strong>Manage notifications:</strong> Enable or disable reminders in the App settings or device system settings</li>
+    <li><strong>Manage subscriptions:</strong> View, modify, or cancel your subscription through your device's account settings</li>
+    <li><strong>Revoke permissions:</strong> Camera and photo library permissions can be revoked at any time in device settings</li>
+</ul>
+
+<h2>11. Notifications</h2>
 <p>
-All medication data is stored locally on your device unless optional cloud synchronization is introduced and explicitly enabled by you in the future.
-We rely on secure storage mechanisms provided by the operating system.
+    The App uses push notifications to remind you about medication doses, low stock alerts, and snooze reminders.
+    Notification delivery depends on device permissions, battery status, and operating system restrictions.
+    We are not responsible for missed reminders caused by device limitations or disabled permissions.
+    You can manage notification preferences within the App or through your device's system settings.
 </p>
 
-<h2>4. Data Sharing</h2>
-<p>We do not sell, share, or transfer your medication data to third parties.</p>
-<p>Data may only be shared if required by law or if you explicitly enable optional cloud synchronization in future versions.</p>
-
-<h2>5. Notifications</h2>
+<h2>12. Children's Privacy</h2>
 <p>
-Reminder notifications depend on device permissions, battery status, and system settings.
-We are not responsible for missed reminders caused by device limitations or disabled permissions.
+    The App does not knowingly collect personal data from children under 13 (or the applicable age in your jurisdiction).
+    The App does not require any personal information to function. If you believe a child has provided personal data
+    through a third-party service integrated in the App, please contact us.
 </p>
 
-<h2>6. Children's Privacy</h2>
+<h2>13. International Users</h2>
 <p>
-The App does not knowingly collect personal data from children under 13 without parental supervision.
-Parents or guardians are responsible for managing profiles created for minors.
+    The App is available globally. If you are located in the European Economic Area (EEA), United Kingdom, or other
+    regions with data protection laws, please note:
+</p>
+<ul>
+    <li>Your medication data is stored locally and never leaves your device</li>
+    <li>Third-party services (AdMob, RevenueCat) may transfer data internationally in accordance with their privacy policies</li>
+    <li>You have the right to access, correct, or delete your data at any time</li>
+    <li>The legal basis for data processing by third-party advertising services is your consent (via ATT prompt or equivalent)</li>
+</ul>
+
+<h2>14. Data Retention</h2>
+<ul>
+    <li><strong>Local data:</strong> Retained on your device until you delete it within the App or uninstall the App</li>
+    <li><strong>AdMob data:</strong> Retained according to Google's data retention policies</li>
+    <li><strong>RevenueCat data:</strong> Retained as long as your subscription is active, plus any period required by applicable law</li>
+</ul>
+
+<h2>15. Medical Disclaimer</h2>
+<p>
+    Pill and Vitamin Reminder is not a medical device and does not provide medical advice, diagnosis, or treatment.
+    Always consult a qualified healthcare professional before making medical or medication decisions. The developer
+    is not responsible for any health outcomes resulting from the use of the App.
 </p>
 
-<h2>7. Data Deletion</h2>
+<h2>16. Changes to This Policy</h2>
 <p>
-You may delete medications, photos, history, or all data from within the App settings.
-Uninstalling the App removes locally stored data from your device.
+    We may update this Privacy Policy from time to time to reflect changes in our practices, third-party services, or
+    applicable laws. Updates will be reflected by changing the "Last Updated" date above. We encourage you to review
+    this Privacy Policy periodically. Continued use of the App after changes constitutes acceptance of the updated policy.
 </p>
 
-<h2>8. Medical Disclaimer</h2>
-<p>
-Pill Tracker is not a medical device and does not provide medical advice.
-Always consult a qualified healthcare professional before making medical or medication decisions.
-</p>
-
-<h2>9. Changes to This Policy</h2>
-<p>
-We may update this Privacy Policy from time to time.
-Updates will be reflected by changing the "Last Updated" date above.
-</p>
-
-<h2>10. Contact Us</h2>
+<h2>17. Contact Us</h2>
 
 <div class="contact-info">
-<p>If you have any questions regarding this Privacy Policy:</p>
-<p><strong>Email:</strong> prestig.rd85@gmail.com</p>
-<p><strong>Developer:</strong> Prokhvatilov Daniil</p>
-<p><strong>Location:</strong> Ukraine</p>
+    <p>If you have any questions or concerns about this Privacy Policy or our data practices:</p>
+    <p><strong>Email:</strong> prestig.rd85@gmail.com</p>
+    <p><strong>Developer:</strong> Prokhvatilov Daniil</p>
+    <p><strong>Location:</strong> Ukraine</p>
 </div>
 
 <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
 
 <p style="text-align:center;color:#7f8c8d;font-size:14px;">
-© 2026 Pill Tracker. All rights reserved.
+    &copy; 2026 Pill and Vitamin Reminder. All rights reserved.
 </p>
 
 </div>
