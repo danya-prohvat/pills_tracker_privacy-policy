@@ -49,6 +49,12 @@
             border-radius: 5px;
             margin-top: 20px;
         }
+        .highlight {
+            background-color: #e8f6ee;
+            border-left: 4px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+        }
         table {
             width: 100%;
             border-collapse: collapse;
@@ -65,6 +71,10 @@
             font-weight: 600;
             color: #34495e;
         }
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            th, td { padding: 8px; font-size: 13px; }
+        }
     </style>
 </head>
 <body>
@@ -73,7 +83,13 @@
 <h1>Privacy Policy for Pill and Vitamin Reminder</h1>
 
 <p class="last-updated"><strong>Effective Date:</strong> February 12, 2026</p>
-<p class="last-updated"><strong>Last Updated:</strong> April 10, 2026</p>
+<p class="last-updated"><strong>Last Updated:</strong> December 13, 2026</p>
+
+<div class="highlight">
+    <p><strong>In short:</strong> your medication data stays on your device. The App contains no advertising, does not track you
+        across other apps or websites, and does not access your device's advertising identifier. The only third-party service
+        that receives data is RevenueCat, which processes anonymous purchase information so your Premium access works.</p>
+</div>
 
 <h2>1. Introduction</h2>
 <p>
@@ -97,71 +113,60 @@
 <p><strong>Important:</strong> All medication and health data is stored locally on your device only. We do not have access to this
     information, and it is never transmitted to our servers or any third party. This data remains entirely under your control.</p>
 
-<h3>2.2 What We Do NOT Collect Directly</h3>
+<h3>2.2 What We Do NOT Collect</h3>
 <ul>
     <li>Personal identification information (name, email, phone number)</li>
     <li>Location data</li>
     <li>Contact lists</li>
     <li>Photos or media unless you manually choose to attach them to a medication</li>
     <li>Health data from HealthKit or any health APIs</li>
+    <li>Your device's advertising identifier (IDFA / Advertising ID)</li>
+    <li>Browsing history or activity in other apps and websites</li>
 </ul>
 
 <h2>3. Information Collected by Third-Party Services</h2>
 
-<p>The App integrates third-party services that may collect certain data as described below:</p>
+<p>The App integrates a small number of third-party services that may receive limited data as described below. The App does not
+    include any advertising or ad-measurement SDKs.</p>
 
-<h3>3.1 Google AdMob (Advertising)</h3>
+<h3>3.1 RevenueCat (Purchase Management)</h3>
 <p>
-    The free version of the App displays advertisements provided by Google AdMob. AdMob may collect the following data
-    to serve and personalize advertisements:
-</p>
-<ul>
-    <li><strong>Device Identifier (IDFA/Advertising ID):</strong> Used to deliver relevant ads and measure ad performance</li>
-    <li><strong>Advertising Data:</strong> Information about advertisements you have viewed or interacted with</li>
-    <li><strong>Device Information:</strong> Device model, operating system version, screen size, and network type</li>
-    <li><strong>IP Address:</strong> Used for approximate geographic targeting of advertisements</li>
-</ul>
-<p>
-    AdMob's data collection is governed by
-    <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
-    Premium subscribers do not see advertisements, and AdMob does not collect data from Premium users.
-</p>
-
-<h3>3.2 RevenueCat (Subscription Management)</h3>
-<p>
-    We use RevenueCat to manage Premium subscriptions and in-app purchases. RevenueCat may collect:
+    We use RevenueCat to manage Premium subscriptions and one-time in-app purchases. RevenueCat may collect:
 </p>
 <ul>
     <li><strong>Anonymous User ID:</strong> A randomly generated identifier (not linked to your personal identity)</li>
     <li><strong>Purchase History:</strong> Subscription status, transaction dates, and product identifiers</li>
-    <li><strong>Device Information:</strong> Device model and operating system version</li>
+    <li><strong>Device Information:</strong> Device model, operating system version, app version, and the dates the App was opened</li>
 </ul>
 <p>
-    RevenueCat does not collect your name, email, or any personal identification information.
-    RevenueCat's data practices are described in their
-    <a href="https://www.revenuecat.com/privacy" target="_blank">Privacy Policy</a>.
+    This data is used only to provide and restore your purchases and to understand, in aggregate, how purchases perform.
+    RevenueCat does not collect your name, email, or any personal identification information, and it does not receive your
+    medication data. RevenueCat's data practices are described in their
+    <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.
 </p>
 
-<h3>3.3 Apple/Google Push Notification Services</h3>
+<h3>3.2 Apple/Google Push Notification Services</h3>
 <p>
     The App uses platform notification services (APNs for iOS, FCM for Android) to deliver medication reminders.
     These services use a device token to route notifications to your device. This token does not contain personal information
     and cannot be used to identify you.
 </p>
 
-<h2>4. App Tracking Transparency (iOS)</h2>
+<h3>3.3 Advertising in Earlier Versions</h3>
 <p>
-    On iOS devices, the App requests your permission to track your activity across other companies' apps and websites
-    through Apple's App Tracking Transparency (ATT) framework. This prompt appears before any advertising data is collected.
+    Earlier versions of the App (version 1.6.1 and below) displayed advertisements from Google AdMob in the free tier. In those
+    versions, AdMob could collect device information, ad interaction data, an approximate location based on IP address, and,
+    only if you allowed tracking through Apple's App Tracking Transparency prompt, the device advertising identifier. That data
+    is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+    Current versions of the App contain no advertising and no AdMob code. To stop any ad-related data collection, update the
+    App to the latest version.
 </p>
-<ul>
-    <li><strong>If you choose "Allow":</strong> AdMob may use your device's advertising identifier to deliver personalized ads.
-        This may result in more relevant advertisements and higher quality ad experience.</li>
-    <li><strong>If you choose "Ask App Not to Track":</strong> AdMob will not use your advertising identifier for cross-app tracking.
-        You will still see advertisements, but they may be less relevant to your interests.</li>
-</ul>
+
+<h2>4. No Tracking</h2>
 <p>
-    You can change your tracking preference at any time in your device settings under Settings → Privacy & Security → Tracking.
+    The App does not track you. We do not link data collected in the App with data from other companies' apps, websites, or
+    offline sources, and we do not share data with advertisers or data brokers. Because the App does not track you, it does not
+    show Apple's App Tracking Transparency (ATT) prompt.
 </p>
 
 <h2>5. Summary of Data Collection</h2>
@@ -182,32 +187,18 @@
         <td>No</td>
     </tr>
     <tr>
-        <td>Device ID (IDFA)</td>
-        <td>Google AdMob</td>
-        <td>Advertising</td>
-        <td>No</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
         <td>Purchase History</td>
         <td>RevenueCat</td>
-        <td>Subscription management</td>
+        <td>Purchase management</td>
         <td>No</td>
         <td>No</td>
     </tr>
     <tr>
         <td>Product Interaction</td>
-        <td>AdMob / RevenueCat</td>
+        <td>RevenueCat</td>
         <td>Analytics</td>
         <td>No</td>
         <td>No</td>
-    </tr>
-    <tr>
-        <td>Advertising Data</td>
-        <td>Google AdMob</td>
-        <td>Advertising</td>
-        <td>No</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td>Crash Data</td>
@@ -243,27 +234,25 @@
     your medication data to external servers, your information remains under your control at all times.
 </p>
 <p>
-    Data collected by third-party services (AdMob, RevenueCat) is stored and secured according to their respective
-    security practices and privacy policies.
+    Data received by RevenueCat is stored and secured according to its security practices and privacy policy.
 </p>
 
 <h2>9. Data Sharing</h2>
-<p>We do not sell your personal data to any third party.</p>
-<p>Data may be shared in the following limited circumstances:</p>
+<p>We do not sell your personal data, and we do not share it with advertisers or data brokers.</p>
+<p>Data may be shared only in the following limited circumstances:</p>
 <ul>
-    <li><strong>Third-party advertising:</strong> AdMob receives device identifiers and advertising data for ad delivery (free tier only)</li>
-    <li><strong>Subscription management:</strong> RevenueCat receives anonymous purchase data to manage your subscription</li>
+    <li><strong>Purchase management:</strong> RevenueCat receives anonymous purchase data to manage your Premium access</li>
     <li><strong>Legal requirements:</strong> We may disclose information if required by law or valid legal process</li>
     <li><strong>User-initiated sharing:</strong> When you use the export feature to share PDF or CSV reports</li>
 </ul>
 
 <h2>10. Your Rights and Choices</h2>
 <ul>
-    <li><strong>Opt out of personalized ads:</strong> Use the ATT prompt (iOS) or device advertising settings to limit ad tracking</li>
     <li><strong>Delete your data:</strong> Remove medications, photos, and history within the App settings, or uninstall the App to delete all local data</li>
     <li><strong>Manage notifications:</strong> Enable or disable reminders in the App settings or device system settings</li>
     <li><strong>Manage subscriptions:</strong> View, modify, or cancel your subscription through your device's account settings</li>
     <li><strong>Revoke permissions:</strong> Camera and photo library permissions can be revoked at any time in device settings</li>
+    <li><strong>Contact us:</strong> Ask questions or make requests about your data using the contact details below</li>
 </ul>
 
 <h2>11. Notifications</h2>
@@ -288,16 +277,15 @@
 </p>
 <ul>
     <li>Your medication data is stored locally and never leaves your device</li>
-    <li>Third-party services (AdMob, RevenueCat) may transfer data internationally in accordance with their privacy policies</li>
+    <li>RevenueCat may transfer anonymous purchase data internationally in accordance with its privacy policy</li>
+    <li>The legal basis for processing purchase data is the performance of a contract — providing the purchases you request</li>
     <li>You have the right to access, correct, or delete your data at any time</li>
-    <li>The legal basis for data processing by third-party advertising services is your consent (via ATT prompt or equivalent)</li>
 </ul>
 
 <h2>14. Data Retention</h2>
 <ul>
     <li><strong>Local data:</strong> Retained on your device until you delete it within the App or uninstall the App</li>
-    <li><strong>AdMob data:</strong> Retained according to Google's data retention policies</li>
-    <li><strong>RevenueCat data:</strong> Retained as long as your subscription is active, plus any period required by applicable law</li>
+    <li><strong>RevenueCat data:</strong> Retained as long as needed to provide your purchases, plus any period required by applicable law</li>
 </ul>
 
 <h2>15. Medical Disclaimer</h2>
